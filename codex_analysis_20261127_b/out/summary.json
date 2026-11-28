@@ -1,0 +1,565 @@
+{
+  "inputs_sha256": {
+    "current_plan.json": "b8f143c0a18917a861bb3db0f929071bcfafbce86cdf1d97162af9ffd9fd6738",
+    "codex_analysis_20261127_b/data/analogue_events.json": "8c1927729aae6a574915490a3814fa0c5a5b9e5a33734382e976dc4969f703e1",
+    "codex_analysis_20261127_b/data/current_signal.json": "d4b44eab4e80c4a7c23cfee9b3ee05d80e5736287e75cd512b720ec5ca6ae676",
+    "codex_analysis_20261127_b/data/daily_factors.csv": "a99e7a32040cb075e43b5fe702a3a82a1b2dcc50e23b8685a0cb7eb0e327fb7c",
+    "codex_analysis_20261127_b/data/sources_web_20261127.json": "4d0a5e4a00ce8d28860ff3dfe46311cf07e93285d26d4c8ba934a7a46f8daa81"
+  },
+  "start": "2010-02-11",
+  "end": "2026-11-27",
+  "trading_days": 4225,
+  "execution_cases": {
+    "VTI": {
+      "cagr_pct": 13.80878994330974,
+      "max_drawdown_pct": -35.00030409058272,
+      "peak_day": "2020-02-19",
+      "trough_day": "2020-03-23",
+      "first_recovery": "2020-08-12",
+      "ending_multiple": 8.775679288468291,
+      "switch_count": 0,
+      "intervals_five_days_or_less": 0,
+      "median_sessions_between_switches": null,
+      "last_switch": null
+    },
+    "TQQQ": {
+      "cagr_pct": 38.52949665455219,
+      "max_drawdown_pct": -81.65984811034824,
+      "peak_day": "2021-11-19",
+      "trough_day": "2022-12-28",
+      "first_recovery": "2024-12-04",
+      "ending_multiple": 238.07765636299612,
+      "switch_count": 0,
+      "intervals_five_days_or_less": 0,
+      "median_sessions_between_switches": null,
+      "last_switch": null
+    },
+    "switch": {
+      "cagr_pct": 34.80105221417391,
+      "max_drawdown_pct": -63.216779119939545,
+      "peak_day": "2020-02-19",
+      "trough_day": "2020-03-23",
+      "first_recovery": "2020-08-03",
+      "ending_multiple": 150.57594575430002,
+      "switch_count": 101,
+      "intervals_five_days_or_less": 58,
+      "median_sessions_between_switches": 3.0,
+      "last_switch": {
+        "date": "2026-11-16",
+        "to": "VTI"
+      }
+    },
+    "open_5bp": {
+      "cagr_pct": 33.992668480688934,
+      "max_drawdown_pct": -63.32696343265445,
+      "peak_day": "2020-02-19",
+      "trough_day": "2020-03-23",
+      "first_recovery": "2020-08-03",
+      "ending_multiple": 136.11057017974608,
+      "switch_count": 101,
+      "intervals_five_days_or_less": 58,
+      "median_sessions_between_switches": 3.0,
+      "last_switch": {
+        "date": "2026-11-16",
+        "to": "VTI"
+      }
+    },
+    "open_10bp": {
+      "cagr_pct": 33.18913211488945,
+      "max_drawdown_pct": -63.436817742582505,
+      "peak_day": "2020-02-19",
+      "trough_day": "2020-03-23",
+      "first_recovery": "2020-08-03",
+      "ending_multiple": 123.03483326159393,
+      "switch_count": 101,
+      "intervals_five_days_or_less": 58,
+      "median_sessions_between_switches": 3.0,
+      "last_switch": {
+        "date": "2026-11-16",
+        "to": "VTI"
+      }
+    },
+    "next_close": {
+      "cagr_pct": 32.58763219824381,
+      "max_drawdown_pct": -62.89834142544666,
+      "peak_day": "2020-02-19",
+      "trough_day": "2020-03-23",
+      "first_recovery": "2020-07-10",
+      "ending_multiple": 114.03013136538875,
+      "switch_count": 101,
+      "intervals_five_days_or_less": 58,
+      "median_sessions_between_switches": 3.0,
+      "last_switch": {
+        "date": "2026-11-16",
+        "to": "VTI"
+      }
+    }
+  },
+  "open_switch_dates": [
+    {
+      "date": "2010-05-21",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-05-24",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-05-27",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-05-28",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-06-08",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-06-11",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-06-29",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-07-14",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-07-19",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-07-23",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-08-12",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-09-07",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2010-09-08",
+      "to": "VTI"
+    },
+    {
+      "date": "2010-09-09",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-06-16",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-06-22",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-06-27",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-06-28",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-08-05",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-09-19",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-09-22",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-10-12",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-11-18",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-12-01",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-12-09",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-12-12",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-12-14",
+      "to": "VTI"
+    },
+    {
+      "date": "2011-12-27",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2011-12-29",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-01-04",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-11-01",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-11-02",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-11-05",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-11-06",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-11-08",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-11-30",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-12-05",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-12-12",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-12-14",
+      "to": "VTI"
+    },
+    {
+      "date": "2012-12-19",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2012-12-24",
+      "to": "VTI"
+    },
+    {
+      "date": "2013-01-03",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2014-10-17",
+      "to": "VTI"
+    },
+    {
+      "date": "2014-10-20",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2015-08-24",
+      "to": "VTI"
+    },
+    {
+      "date": "2015-10-16",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-01-07",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-03-22",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-03-24",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-03-30",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-04-28",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-05-25",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-06-16",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-06-17",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-06-20",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-06-22",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-06-23",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-06-24",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-06-27",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-07-01",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2016-07-06",
+      "to": "VTI"
+    },
+    {
+      "date": "2016-07-07",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2018-10-12",
+      "to": "VTI"
+    },
+    {
+      "date": "2018-10-15",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2018-10-25",
+      "to": "VTI"
+    },
+    {
+      "date": "2018-11-02",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2018-11-05",
+      "to": "VTI"
+    },
+    {
+      "date": "2018-11-08",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2018-11-12",
+      "to": "VTI"
+    },
+    {
+      "date": "2019-02-19",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2019-02-22",
+      "to": "VTI"
+    },
+    {
+      "date": "2019-02-25",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2019-03-08",
+      "to": "VTI"
+    },
+    {
+      "date": "2019-03-12",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2019-06-03",
+      "to": "VTI"
+    },
+    {
+      "date": "2019-06-05",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2020-03-10",
+      "to": "VTI"
+    },
+    {
+      "date": "2020-03-11",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2020-03-12",
+      "to": "VTI"
+    },
+    {
+      "date": "2020-04-09",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2022-01-21",
+      "to": "VTI"
+    },
+    {
+      "date": "2022-02-03",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2022-02-04",
+      "to": "VTI"
+    },
+    {
+      "date": "2022-02-10",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2022-02-11",
+      "to": "VTI"
+    },
+    {
+      "date": "2022-03-30",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2022-03-31",
+      "to": "VTI"
+    },
+    {
+      "date": "2022-04-05",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2022-04-06",
+      "to": "VTI"
+    },
+    {
+      "date": "2023-01-27",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2023-01-31",
+      "to": "VTI"
+    },
+    {
+      "date": "2023-02-01",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2023-03-13",
+      "to": "VTI"
+    },
+    {
+      "date": "2023-03-14",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2025-03-07",
+      "to": "VTI"
+    },
+    {
+      "date": "2025-05-13",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2026-03-23",
+      "to": "VTI"
+    },
+    {
+      "date": "2026-04-09",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2026-11-06",
+      "to": "VTI"
+    },
+    {
+      "date": "2026-11-12",
+      "to": "TQQQ"
+    },
+    {
+      "date": "2026-11-16",
+      "to": "VTI"
+    }
+  ],
+  "levels": {
+    "day": "2026-11-27",
+    "close": 26726.390625,
+    "sma200": 28098.604208984376,
+    "nextSignal": "VTI",
+    "nextThreshold": 28115.744886542085,
+    "fixed_goal": 28099,
+    "pct_to_fixed_goal": 5.1357852669215776,
+    "pct_to_next_cross": 5.198435812138724
+  },
+  "historical_frequency": {
+    "base": {
+      "21": {
+        "n": 70,
+        "fixed_hit": 36,
+        "fixed_end": 25,
+        "moving_hit": 40,
+        "moving_end": 26
+      },
+      "63": {
+        "n": 41,
+        "fixed_hit": 32,
+        "fixed_end": 23,
+        "moving_hit": 34,
+        "moving_end": 24
+      }
+    },
+    "ma50_above_200": {
+      "21": {
+        "n": 28,
+        "fixed_hit": 11,
+        "fixed_end": 11,
+        "moving_hit": 14,
+        "moving_end": 10
+      },
+      "63": {
+        "n": 25,
+        "fixed_hit": 18,
+        "fixed_end": 13,
+        "moving_hit": 20,
+        "moving_end": 14
+      }
+    },
+    "vol_above_25pct": {
+      "21": {
+        "n": 41,
+        "fixed_hit": 20,
+        "fixed_end": 12,
+        "moving_hit": 23,
+        "moving_end": 12
+      },
+      "63": {
+        "n": 26,
+        "fixed_hit": 18,
+        "fixed_end": 13,
+        "moving_hit": 20,
+        "moving_end": 13
+      }
+    }
+  },
+  "example_loss_on_initial_sleeve_at_sample_drawdown": 1106.293634598942
+}

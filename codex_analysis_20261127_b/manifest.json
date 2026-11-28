@@ -1,0 +1,72 @@
+{
+  "inputs_sha256": {
+    "current_plan.json": "b8f143c0a18917a861bb3db0f929071bcfafbce86cdf1d97162af9ffd9fd6738",
+    "codex_analysis_20261127_b/data/analogue_events.json": "8c1927729aae6a574915490a3814fa0c5a5b9e5a33734382e976dc4969f703e1",
+    "codex_analysis_20261127_b/data/current_signal.json": "d4b44eab4e80c4a7c23cfee9b3ee05d80e5736287e75cd512b720ec5ca6ae676",
+    "codex_analysis_20261127_b/data/daily_factors.csv": "a99e7a32040cb075e43b5fe702a3a82a1b2dcc50e23b8685a0cb7eb0e327fb7c",
+    "codex_analysis_20261127_b/data/sources_web_20261127.json": "4d0a5e4a00ce8d28860ff3dfe46311cf07e93285d26d4c8ba934a7a46f8daa81"
+  },
+  "reproduce": [
+    "python3 -I codex_analysis_20261127_b/backtest.py .",
+    "python3 -I codex_analysis_20261127_b/plot.py codex_analysis_20261127_b/out/wealth.csv codex_analysis_20261127_b/figures/wealth_drawdown.png"
+  ],
+  "files": {
+    "README.md": {
+      "sha256": "82c03debb8514990da44feff98efdf61b64bee334d06010d9afae3507dbcab00",
+      "bytes": 10625
+    },
+    "backtest.py": {
+      "sha256": "d30d50a5305268f95ef4c08c7401e867a606f121478a0db85039525bcf862213",
+      "bytes": 4954
+    },
+    "data/analogue_events.json": {
+      "sha256": "8c1927729aae6a574915490a3814fa0c5a5b9e5a33734382e976dc4969f703e1",
+      "bytes": 57465
+    },
+    "data/current_signal.json": {
+      "sha256": "d4b44eab4e80c4a7c23cfee9b3ee05d80e5736287e75cd512b720ec5ca6ae676",
+      "bytes": 145
+    },
+    "data/daily_factors.csv": {
+      "sha256": "a99e7a32040cb075e43b5fe702a3a82a1b2dcc50e23b8685a0cb7eb0e327fb7c",
+      "bytes": 320439
+    },
+    "data/sources_web_20261127.json": {
+      "sha256": "4d0a5e4a00ce8d28860ff3dfe46311cf07e93285d26d4c8ba934a7a46f8daa81",
+      "bytes": 10651
+    },
+    "figures/wealth_drawdown.png": {
+      "sha256": "cd33d3d32d6914185fa14991f91abc55f4f4934a2070390517e2fa3ac9c3e10b",
+      "bytes": 232354
+    },
+    "out/summary.json": {
+      "sha256": "c39cb7070ee6122d24ad4af1118e2bace75a97799959ab89b445b38b4ef4e924",
+      "bytes": 10682
+    },
+    "out/wealth.csv": {
+      "sha256": "3bc043d3c4b239be637cd33c6e7ec2d859b132f34776b5224b04a068b93a9155",
+      "bytes": 205251
+    },
+    "plot.py": {
+      "sha256": "5546caad1b3ae6d8bf549d2ecf142c7d765831933abb1e1574f8194e35809cfd",
+      "bytes": 4859
+    },
+    "prepare.mjs": {
+      "sha256": "2ca8341cc898840571c30ab7a8db1f314f34601b0cc3d5ae01ab42c3875b99bc",
+      "bytes": 2457
+    },
+    "select_analogues.py": {
+      "sha256": "937150b753c71fad23265ec8f3cc3330a3cc4960a5e8040397054d61eb7f6f64",
+      "bytes": 2032
+    }
+  },
+  "clean_export": {
+    "git_archive_staged_tree": true,
+    "removed_outputs_and_figures": true,
+    "byte_identical_outputs": 3,
+    "matching_source_extractions": 3,
+    "independent_max_difference_percentage_points": 2.091482542709855e-10,
+    "plot_rendering": "Python 3.14.7, Matplotlib 3.11.2, Pillow 13.0.0, DejaVu Sans, Agg",
+    "verified_png_visually": true
+  }
+}
