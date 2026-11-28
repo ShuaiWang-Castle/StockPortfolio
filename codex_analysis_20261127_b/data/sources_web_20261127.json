@@ -1,0 +1,260 @@
+[
+  {
+    "source": "Yahoo Finance VTI",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTI?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "ab0edec8ba12269830f18c07c8b4780142c1a0e3d12407f39254a7caa3bf2635",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "daily_factors.csv"
+    ]
+  },
+  {
+    "source": "Yahoo Finance TQQQ",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TQQQ?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "16ef286a890bd754c53a6744b3ff218dbae013b4cd6b7979e4728abdba9dc5f7",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "daily_factors.csv"
+    ]
+  },
+  {
+    "source": "Yahoo Finance NDX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "8b07ddb49b6bd014dbab66a1b3d00c493e546228d5d7c17422022b8d1c6d30bd",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "daily_factors.csv",
+      "current_signal.json"
+    ]
+  },
+  {
+    "source": "NASDAQ via FRED",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100&cosd=1985-01-01&coed=2026-11-27",
+    "sha256": "ac3b24854ef211c9854591eacdcf7f6330d7f4e887c7f742fe59d435005149a0",
+    "retrieved_at": "2026-11-28T17:24:40-05:00",
+    "claim": "1986 年起纳指 100 收盘，以历史周末状态测算期间越线及期末收盘频率。",
+    "script_inputs": [
+      "analogue_events.json"
+    ]
+  },
+  {
+    "source": "go-stock",
+    "url": "https://github.com/ArvinLovegood/go-stock/blob/5b64950e162c8b592e6f4c5d092e18c4ade0263c/frontend/src/components/kline/calc.ts#L3-L15",
+    "claim": "真实运行 smaValues 对每日 NDX 收盘取 200 日简单平均。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": [
+      "daily_factors.csv",
+      "current_signal.json"
+    ]
+  },
+  {
+    "source": "ProShares",
+    "url": "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+    "claim": "TQQQ 以费用前单日三倍纳指 100 表现为目标。实际复权基金行情已计入持续费用与融资影响。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "claim": "12/8–9 召开 FOMC 会议。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "NVIDIA",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "claim": "董事会 11/22 决议黄仁勋复任，11/23 公告。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "Bloomberg / S&P Global Ratings",
+    "url": "https://bloomberg.com/news/articles/2026-11-25/s-p-says-it-may-downgrade-nvidia-s-ratings-on-governance-worries",
+    "claim": "11/25 报道，S&P 将 NVIDIA 评级列入负面观察，关注治理风险。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "NY Fed",
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-11-19&endDate=2026-11-27&operationTypes=repo",
+    "claim": "11/27 常备回购早场接受 231.5 亿美元，下午为零。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "ICE BofA via St. Louis Fed FRED",
+    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "retrieved_at": "2026-11-28T17:16:22-05:00",
+    "updated_et": "2026-11-27T12:46:00-05:00",
+    "next_release": "2026-11-30",
+    "series": "BAMLH0A0HYM2",
+    "claim": "高收益债OAS，11/26 感恩节标记值与 11/25 相同，11/27 未公布。",
+    "observations_bp": {
+      "2026-11-20": 376,
+      "2026-11-23": 363,
+      "2026-11-24": 372,
+      "2026-11-25": 377,
+      "2026-11-26": 377
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "ICE BofA via St. Louis Fed FRED",
+    "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+    "retrieved_at": "2026-11-28T17:16:22-05:00",
+    "updated_et": "2026-11-27T12:46:00-05:00",
+    "next_release": "2026-11-30",
+    "series": "BAMLC0A0CM",
+    "claim": "投资级债OAS，11/26 感恩节标记值与 11/25 相同，11/27 未公布。",
+    "observations_bp": {
+      "2026-11-20": 98,
+      "2026-11-23": 97,
+      "2026-11-24": 98,
+      "2026-11-25": 99,
+      "2026-11-26": 99
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "Fed policy",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "6530f7a58505284f723e7e614312ad72b3e3080675d4c140bcbdde68a3d2ea22",
+    "claim": "10/28 决议维持联邦基金利率目标区间。",
+    "numeric_inputs": {
+      "rate_low_pct": 3.75,
+      "rate_high_pct": 4.0
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "Fed minutes",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "ab1b09829cea00240ae9bcfab82a4420ac8cbba1770d2930cf189dc86aa1080d",
+    "claim": "10/27–28 会议纪要显示，按各自对就业及通胀的基准展望，几乎所有与会者预期进一步紧缩合适。下次会议为 12/8–9。",
+    "numeric_inputs": null,
+    "script_inputs": []
+  },
+  {
+    "source": "Kalshi 12/9 加 25bp 合约",
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "749efc4358e3822a30fcbca30fb42f771459d903d4c85d2d3ebb0873fae5d762",
+    "claim": "单份最高兑付一美元的 12/9 精确加息 25 bp 合约，抓取时的买卖价和最近成交。报价仅供参考。",
+    "numeric_inputs": {
+      "bid_usd": 0.93,
+      "ask_usd": 0.94,
+      "last_usd": 0.94,
+      "event_date": "2026-12-09"
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "U.S. Treasury",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "c02296fc72cb01b751ab652ca37eba899a47be60b7c0dd883b6140b317dd9a58",
+    "claim": "11/27 美国国债名义期限结构，相比 11/20 长利率仍高。",
+    "numeric_inputs": {
+      "2026-11-20": {
+        "2y_pct": 4.63,
+        "10y_pct": 4.92
+      },
+      "2026-11-25": {
+        "2y_pct": 4.61,
+        "10y_pct": 4.85
+      },
+      "2026-11-27": {
+        "2y_pct": 4.69,
+        "10y_pct": 4.94
+      }
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "BEA PCE",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "0ee89334eb29d29528cca95fdcdd513c581872b896d2df37c18d9592eb301419",
+    "claim": "10 月整体及核心 PCE 通胀均高于政策目标。实际消费月率四舍五入后持平。下次 12/23。",
+    "numeric_inputs": {
+      "headline_yoy_pct": 3.8,
+      "core_yoy_pct": 3.3,
+      "headline_mom_pct": 0.3,
+      "core_mom_pct": 0.3
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "BEA GDP",
+    "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "7c89a761bd78a144520f67dcb2ef2f89d2258ddc23c29fb4d9d36b9e9495bf4a",
+    "claim": "11/25 二次估计，Q3 实际 GDP 年化增长，国内私人最终销售和企业利润均增加。",
+    "numeric_inputs": {
+      "q3_real_gdp_saar_pct": 4.3,
+      "q2_real_gdp_saar_pct": 2.2,
+      "q3_real_final_sales_private_domestic_saar_pct": 5.8,
+      "increase_quarterly_profit_saar_usd_bn": 206.0
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+    "retrieved_at": "2026-11-28T17:24:54-05:00",
+    "raw_sha256": "8dfef8b92a09b1a99719c24e09769ca6eb67f1519028e66b7de105edb67507ff",
+    "claim": "11/25 提出对 14 个经济体采取关税行动，2027/1/25 就提案举行听证。",
+    "numeric_inputs": null,
+    "script_inputs": []
+  },
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+    "retrieved_at": "2026-11-28T17:26:21-05:00",
+    "claim": "10 月新增非农 16.5 万、失业率 4.1%。",
+    "numeric_inputs": {
+      "payrolls": 165000,
+      "unemployment_pct": 4.1
+    },
+    "script_inputs": []
+  },
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "retrieved_at": "2026-11-28T17:26:21-05:00",
+    "claim": "12/4 非农，12/10 CPI；均预定 08:30 ET。",
+    "script_inputs": []
+  },
+  {
+    "source": "Cboe",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+    "retrieved_at": "2026-11-28T17:26:21-05:00",
+    "claim": "Cboe 纳指 100 波动率指数从 11/20 的 45.25 降至 11/27 的 33.34。",
+    "numeric_inputs": {
+      "2026-11-20": 45.25,
+      "2026-11-27": 33.34
+    },
+    "raw_sha256": "5c733cc736f1228ad84fbd2ce80fd064cddda31e8845f7c51a419556c80b8a10",
+    "script_inputs": []
+  },
+  {
+    "source": "Broadcom IR",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "retrieved_at": "2026-11-28T17:26:21-05:00",
+    "claim": "12/9 美股收盘后发布季度财报和公司展望。",
+    "script_inputs": []
+  },
+  {
+    "source": "NVIDIA IR",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "retrieved_at": "2026-11-28T17:26:21-05:00",
+    "claim": "最近季度数据中心收入为 1,076 亿美元，Q4 公司收入指引中点 1,300 亿美元。",
+    "script_inputs": []
+  }
+]
