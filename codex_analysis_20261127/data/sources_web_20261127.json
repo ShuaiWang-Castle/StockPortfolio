@@ -1,0 +1,321 @@
+[
+  {
+    "source": "Yahoo Finance GSPC",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 7561.67,
+      "2026-11-20": 6910.39,
+      "2026-11-23": 7237.17,
+      "2026-11-24": 7201.09,
+      "2026-11-25": 7182.78,
+      "2026-11-27": 7297.49,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 7818.93
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "GSPC",
+    "sha256": "8e5203d2d9dd05aa02fecb25a3586da542db4571f8ce32f78825d6782d8f46b3"
+  },
+  {
+    "source": "Yahoo Finance NDX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 27943.74,
+      "2026-11-20": 25028.98,
+      "2026-11-23": 26746.1,
+      "2026-11-24": 26214.17,
+      "2026-11-25": 26046.9,
+      "2026-11-27": 26726.39,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 31224.47
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "NDX",
+    "sha256": "8b4e0cf4b5540bd538a3c697868ab0914ab41291195d6e44073818f7968d4df7"
+  },
+  {
+    "source": "Yahoo Finance VTI",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTI?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 371.11,
+      "2026-11-20": 340.02,
+      "2026-11-23": 355.27,
+      "2026-11-24": 353.84,
+      "2026-11-25": 353.2,
+      "2026-11-27": 359.4,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 382.54
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "VTI",
+    "sha256": "cee387872eff25feb26f68968894f0d82ffb76fcccec982807b4d758d008a8a5"
+  },
+  {
+    "source": "Yahoo Finance TQQQ",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TQQQ?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 57.68,
+      "2026-11-20": 41.2,
+      "2026-11-23": 49.1,
+      "2026-11-24": 46.19,
+      "2026-11-25": 45.28,
+      "2026-11-27": 48.85,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 84.25
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "TQQQ",
+    "sha256": "15eb324b5a96389ffc7f60c2c74064689470fd714bca1fcc1ea672f35d19455a"
+  },
+  {
+    "source": "Yahoo Finance RUT",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 2790.49,
+      "2026-11-20": 2581.79,
+      "2026-11-23": 2669.66,
+      "2026-11-24": 2684.94,
+      "2026-11-25": 2704.06,
+      "2026-11-27": 2750.3,
+      "oct_high_day": "2026-10-29",
+      "oct_high": 2859.22
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "RUT",
+    "sha256": "5970f2f9f8baca9d377abd4f1da4aaaf7b849f39981f5faad033f07f415314a5"
+  },
+  {
+    "source": "Yahoo Finance QQQ",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 679.89,
+      "2026-11-20": 608.45,
+      "2026-11-23": 651.03,
+      "2026-11-24": 638.1,
+      "2026-11-25": 633.93,
+      "2026-11-27": 650.99,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 759.66
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "QQQ",
+    "sha256": "97a6d074c812ba969e74fdc5d31fb5843460ebe682e0a7c6c673e4d9b328ed25"
+  },
+  {
+    "source": "Yahoo Finance RSP",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 221.16,
+      "2026-11-20": 207.44,
+      "2026-11-23": 212.82,
+      "2026-11-24": 213.96,
+      "2026-11-25": 215.74,
+      "2026-11-27": 218.38,
+      "oct_high_day": "2026-10-29",
+      "oct_high": 220.04
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "RSP",
+    "sha256": "c55af1a909baf0b3ba2daf749b22221b82d9733da95c0ca7ebe929e9843ca551"
+  },
+  {
+    "source": "Cboe VIX",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 19.3,
+      "2026-11-20": 35.89,
+      "2026-11-23": 26.62,
+      "2026-11-24": 26.36,
+      "2026-11-25": 28.29,
+      "2026-11-27": 23.81
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "VIX",
+    "sha256": "10a4decca1103ab5028c2d0b66af6b20216db9e274610c871438712c086070d7"
+  },
+  {
+    "source": "Yahoo Finance NVDA",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1788235200&period2=1795842000&interval=1d",
+    "claim": "常规交易日收盘价或指数点位。10 月字段为该月最高收盘。",
+    "script_inputs": {
+      "2026-11-13": 162.85,
+      "2026-11-20": 125.53,
+      "2026-11-23": 165.05,
+      "2026-11-24": 155.38,
+      "2026-11-25": 149.3,
+      "2026-11-27": 150.49,
+      "oct_high_day": "2026-10-06",
+      "oct_high": 239.24
+    },
+    "retrieved_at": "2026-11-28T17:14:55-05:00",
+    "symbol": "NVDA",
+    "sha256": "a6955b3ac6c79a9edc01faee98469859d83ca7d101284d11aca48ae9a2401535"
+  },
+  {
+    "source": "Yahoo Finance NDX 长区间",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "claim": "均线、历史事件及含分红复权行情的抽取源文件。记录获取时原始响应指纹。",
+    "script_inputs": [
+      "history.json",
+      "technical.json"
+    ],
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "sha256": "8b07ddb49b6bd014dbab66a1b3d00c493e546228d5d7c17422022b8d1c6d30bd"
+  },
+  {
+    "source": "Yahoo Finance VTI 长区间",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTI?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "claim": "均线、历史事件及含分红复权行情的抽取源文件。记录获取时原始响应指纹。",
+    "script_inputs": [
+      "history.json",
+      "technical.json"
+    ],
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "sha256": "ab0edec8ba12269830f18c07c8b4780142c1a0e3d12407f39254a7caa3bf2635"
+  },
+  {
+    "source": "Yahoo Finance TQQQ 长区间",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TQQQ?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "claim": "均线、历史事件及含分红复权行情的抽取源文件。记录获取时原始响应指纹。",
+    "script_inputs": [
+      "history.json",
+      "technical.json"
+    ],
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "sha256": "16ef286a890bd754c53a6744b3ff218dbae013b4cd6b7979e4728abdba9dc5f7"
+  },
+  {
+    "source": "ICE BofA via St. Louis Fed FRED",
+    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "claim": "高收益债OAS，11/26 感恩节标记值与 11/25 相同，11/27 未公布。",
+    "script_inputs": {
+      "2026-11-20": 376,
+      "2026-11-23": 363,
+      "2026-11-24": 372,
+      "2026-11-25": 377,
+      "2026-11-26": 377
+    },
+    "retrieved_at": "2026-11-28T17:16:22-05:00",
+    "symbol": "BAMLH0A0HYM2"
+  },
+  {
+    "source": "ICE BofA via St. Louis Fed FRED",
+    "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+    "claim": "投资级债OAS，11/26 感恩节标记值与 11/25 相同，11/27 未公布。",
+    "script_inputs": {
+      "2026-11-20": 98,
+      "2026-11-23": 97,
+      "2026-11-24": 98,
+      "2026-11-25": 99,
+      "2026-11-26": 99
+    },
+    "retrieved_at": "2026-11-28T17:16:22-05:00",
+    "symbol": "BAMLC0A0CM"
+  },
+  {
+    "source": "NVIDIA",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+    "claim": "11/23 公告复任，独立调查继续。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:16:22-05:00"
+  },
+  {
+    "source": "FDIC",
+    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+    "claim": "11/27 19:22 ET 周五收盘后发出公告，United Fidelity 被接管，First Citizens 接收其绝大多数资产和存款；9/30 该行总资产 59 亿美元。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:16:22-05:00"
+  },
+  {
+    "source": "ALFRED / NY Fed",
+    "url": "https://alfred.stlouisfed.org/release?rd=2026-11-27&rid=379",
+    "claim": "11/27 隔夜回购日合计 231.5 亿美元，与直接操作 API 交叉核对。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:16:22-05:00"
+  },
+  {
+    "source": "go-stock",
+    "url": "https://github.com/ArvinLovegood/go-stock/blob/5b64950e162c8b592e6f4c5d092e18c4ade0263c/frontend/src/components/kline/calc.ts",
+    "claim": "本地实际调用 smaValues 和 rsiBundle。该 RSI 使用窗口涨跌总量。",
+    "script_inputs": "technical.json",
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "ProShares",
+    "url": "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+    "claim": "目标为 Nasdaq-100 费用前单日表现的三倍。",
+    "script_inputs": {
+      "daily_multiple": 3
+    },
+    "retrieved_at": "2026-11-28T17:19:14-05:00",
+    "symbol": "fund"
+  },
+  {
+    "source": "Vanguard",
+    "url": "https://advisors.vanguard.com/investments/products/vti/vanguard-total-stock-market-etf",
+    "claim": "VTI 覆盖美国大中小微市值股票。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "Nasdaq",
+    "url": "https://indexes.nasdaq.com/Index/Overview/NDX",
+    "claim": "Nasdaq-100 覆盖纳斯达克上市的大型非金融企业。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "NYSE",
+    "url": "https://www.nyse.com/trade/hours-calendars",
+    "claim": "11/27 半日正常交易 13:00 ET 收盘。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "NVIDIA 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "claim": "11/22 董事会决议复任黄仁勋，11/23 公告。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "AP",
+    "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+    "claim": "周五半日收盘及周涨幅交叉核验。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:19:14-05:00"
+  },
+  {
+    "source": "Nasdaq TQQQ",
+    "url": "https://api.nasdaq.com/api/quote/TQQQ/info?assetclass=etf",
+    "claim": "11/27 最新常规成交价 48.85 美元，与日线收盘一致。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:15:44-05:00",
+    "sha256": "9e0ff54e99109fba71a6058e3b97c1a19647649212e429bd28c4ba1a4e05cea3"
+  },
+  {
+    "source": "ProShares NAV",
+    "url": "https://accounts.profunds.com/etfdata/ByFund/TQQQ-historical_nav.csv",
+    "claim": "发行人净值与二级市场收盘存在差异。11/20 为 40.7477，11/27 为 48.7521。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:15:27-05:00",
+    "sha256": "05f9615ba0c01c2879383997a364faff5974b7547473582e232bc18ef3344afb"
+  },
+  {
+    "source": "go-stock 美股行情模块",
+    "url": "https://github.com/ArvinLovegood/go-stock/blob/5b64950e162c8b592e6f4c5d092e18c4ade0263c/backend/data/yahoo_finance_api.go#L119-L190",
+    "claim": "在隔离环境运行原 DailyKLine 读取 usTQQQ，980 个交易日与独立下载的时序按日期及收盘逐行核对。HTTP 客户端采用普通直连配置。",
+    "script_inputs": null,
+    "retrieved_at": "2026-11-28T17:20:27-05:00",
+    "go_source_sha256": "23169486f8ae0178f2730df4cc9313e04541338bcb5e232a88d49a37032671eb",
+    "original_output_sha256": "8ad988b689ae4bd6e914e547a60d26152dc0ec1082137bc1fd95c6f2d51cea2f"
+  }
+]
