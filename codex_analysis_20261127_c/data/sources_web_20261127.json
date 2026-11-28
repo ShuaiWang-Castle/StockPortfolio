@@ -1,0 +1,59 @@
+[
+  {
+    "source": "Yahoo Finance VTI",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTI?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "ab0edec8ba12269830f18c07c8b4780142c1a0e3d12407f39254a7caa3bf2635",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "上次已冻结的 daily_factors.csv"
+    ]
+  },
+  {
+    "source": "Yahoo Finance TQQQ",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TQQQ?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "16ef286a890bd754c53a6744b3ff218dbae013b4cd6b7979e4728abdba9dc5f7",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "上次已冻结的 daily_factors.csv"
+    ]
+  },
+  {
+    "source": "Yahoo Finance NDX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&period1=1230786000&period2=1795842000&events=div%2Csplits",
+    "sha256": "8b07ddb49b6bd014dbab66a1b3d00c493e546228d5d7c17422022b8d1c6d30bd",
+    "retrieved_at": "2026-11-28T17:17:05-05:00",
+    "claim": "常规美股日线。纳指价格生成信号，两只 ETF 由当天开收盘和含分红复权收盘推导回报因子。",
+    "script_inputs": [
+      "上次已冻结的 daily_factors.csv",
+      "data/week_ends.csv"
+    ]
+  },
+  {
+    "source": "go-stock",
+    "url": "https://github.com/ArvinLovegood/go-stock/blob/5b64950e162c8b592e6f4c5d092e18c4ade0263c/frontend/src/components/kline/calc.ts#L3-L15",
+    "claim": "真实运行 smaValues 对每日 NDX 收盘取 200 日简单平均。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": [
+      "上次已冻结的 daily_factors.csv",
+      "data/week_ends.csv"
+    ]
+  },
+  {
+    "source": "ProShares",
+    "url": "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+    "claim": "TQQQ 以费用前单日三倍纳指 100 表现为目标。实际复权基金行情已计入持续费用与融资影响。",
+    "retrieved_at": "2026-11-28T17:27:35-05:00",
+    "script_inputs": []
+  },
+  {
+    "source": "Codex PR 20 特定提交",
+    "url": "https://github.com/ShuaiWang-Castle/StockPortfolio/blob/6282261ccd8d61cb96fca6c72dde6ce4638bc1c6/codex_analysis_20261127_b/data/daily_factors.csv",
+    "claim": "三方使用相同的分红、拆股复权隔夜及日内收益因子，以及根据前一交易日纳指信号计算的开盘目标。",
+    "retrieved_at": "2026-11-28T17:36:44-05:00",
+    "script_inputs": [
+      "codex_analysis_20261127_b/data/daily_factors.csv"
+    ]
+  }
+]

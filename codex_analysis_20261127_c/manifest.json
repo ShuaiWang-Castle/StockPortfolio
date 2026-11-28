@@ -1,0 +1,57 @@
+{
+  "inputs_sha256": {
+    "current_plan.json": "b8f143c0a18917a861bb3db0f929071bcfafbce86cdf1d97162af9ffd9fd6738",
+    "codex_analysis_20261127_c/data/week_ends.csv": "f376ff680b4abd5b2ee1697419fe99aeb8b531c11644912153a34a6e3ac718ff",
+    "codex_analysis_20261127_b/data/daily_factors.csv": "a99e7a32040cb075e43b5fe702a3a82a1b2dcc50e23b8685a0cb7eb0e327fb7c",
+    "codex_analysis_20261127_c/data/sources_web_20261127.json": "953f177fe68e358d33d178a75fd97c717acd457c2f6e1db365758e639f0b4fce"
+  },
+  "reproduce": [
+    "python3 -I codex_analysis_20261127_c/rank.py ."
+  ],
+  "files": {
+    "README.md": {
+      "sha256": "e51a94430a5c8564a736f851cd09205945b064682414969a3b8cddde07aec494",
+      "bytes": 5432
+    },
+    "data/sources_web_20261127.json": {
+      "sha256": "953f177fe68e358d33d178a75fd97c717acd457c2f6e1db365758e639f0b4fce",
+      "bytes": 2854
+    },
+    "data/week_ends.csv": {
+      "sha256": "f376ff680b4abd5b2ee1697419fe99aeb8b531c11644912153a34a6e3ac718ff",
+      "bytes": 38269
+    },
+    "out/events.csv": {
+      "sha256": "f7ca116b99cbdfd98614786b0341b14918ddbd551be98c31eb4ea10f179d2440",
+      "bytes": 8294
+    },
+    "out/summary.json": {
+      "sha256": "3b480601b41e5422b85b71f49e6da622abc1c75762bfe0ac2769525d2ff1d59c",
+      "bytes": 7218
+    },
+    "prepare_weeks.mjs": {
+      "sha256": "c93071680adee932bac06a636fdc2df97d8ecf86e0b286903e5bb256702b08b9",
+      "bytes": 1351
+    },
+    "rank.py": {
+      "sha256": "474987e20f785d4a11173a5607ac53bcd6f31b4f8d1645837de6fd7c416255d0",
+      "bytes": 4802
+    }
+  },
+  "clean_export": {
+    "git_archive_staged_files": true,
+    "removed_outputs_before_rerun": true,
+    "byte_identical_outputs": [
+      "events.csv",
+      "summary.json"
+    ],
+    "byte_identical_regenerated_inputs": [
+      "data/week_ends.csv"
+    ],
+    "python": "3.14.7",
+    "node": "v24.21.0",
+    "go_stock_commit": "5b64950e162c8b592e6f4c5d092e18c4ade0263c",
+    "independent_paired_window_rows_checked": 89,
+    "independent_terminal_usd_tolerance": 5.1e-07
+  }
+}

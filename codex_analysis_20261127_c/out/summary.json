@@ -1,0 +1,298 @@
+{
+  "inputs_sha256": {
+    "current_plan.json": "b8f143c0a18917a861bb3db0f929071bcfafbce86cdf1d97162af9ffd9fd6738",
+    "codex_analysis_20261127_c/data/week_ends.csv": "f376ff680b4abd5b2ee1697419fe99aeb8b531c11644912153a34a6e3ac718ff",
+    "codex_analysis_20261127_b/data/daily_factors.csv": "a99e7a32040cb075e43b5fe702a3a82a1b2dcc50e23b8685a0cb7eb0e327fb7c",
+    "codex_analysis_20261127_c/data/sources_web_20261127.json": "953f177fe68e358d33d178a75fd97c717acd457c2f6e1db365758e639f0b4fce"
+  },
+  "sample_start": "2010-02-11",
+  "last_observation": {
+    "date": "2026-11-27",
+    "gap200": "-0.048835649407",
+    "weekly_return": "0.067817790596",
+    "ma50_above_ma200": "1"
+  },
+  "initial_usd": 1750.0,
+  "groups": {
+    "21": {
+      "base": {
+        "n": 25,
+        "winner_groups": {
+          "TQQQ": 17,
+          "VTI": 2,
+          "switch+VTI": 6
+        },
+        "first_including_ties": {
+          "TQQQ": 17,
+          "switch": 6,
+          "VTI": 8
+        },
+        "fractional_win_count": {
+          "TQQQ": 17.0,
+          "switch": 3.0,
+          "VTI": 5.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2031.9928799331183,
+          "switch": 1827.8674052038605,
+          "VTI": 1831.3279786364103
+        }
+      },
+      "all_overlapping": {
+        "n": 54,
+        "winner_groups": {
+          "TQQQ": 32,
+          "VTI": 4,
+          "switch+VTI": 18
+        },
+        "first_including_ties": {
+          "TQQQ": 32,
+          "switch": 18,
+          "VTI": 22
+        },
+        "fractional_win_count": {
+          "TQQQ": 32.0,
+          "switch": 9.0,
+          "VTI": 13.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 1864.8820881283027,
+          "switch": 1767.7663604057166,
+          "VTI": 1773.604960388026
+        }
+      },
+      "base_cost_5bp_per_side": {
+        "n": 25,
+        "winner_groups": {
+          "TQQQ": 17,
+          "VTI": 2,
+          "switch+VTI": 6
+        },
+        "first_including_ties": {
+          "TQQQ": 17,
+          "switch": 6,
+          "VTI": 8
+        },
+        "fractional_win_count": {
+          "TQQQ": 17.0,
+          "switch": 3.0,
+          "VTI": 5.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2029.9619025418817,
+          "switch": 1818.7508777295766,
+          "VTI": 1831.3279786364103
+        }
+      },
+      "base_plus_rebound": {
+        "n": 5,
+        "winner_groups": {
+          "TQQQ": 3,
+          "VTI": 1,
+          "switch+VTI": 1
+        },
+        "first_including_ties": {
+          "TQQQ": 3,
+          "switch": 1,
+          "VTI": 2
+        },
+        "fractional_win_count": {
+          "TQQQ": 3.0,
+          "switch": 0.5,
+          "VTI": 1.5
+        },
+        "median_terminal_usd": {
+          "TQQQ": 1898.2077222897144,
+          "switch": 1765.4575313272435,
+          "VTI": 1765.4575313272435
+        }
+      },
+      "base_plus_ma50": {
+        "n": 13,
+        "winner_groups": {
+          "TQQQ": 9,
+          "VTI": 2,
+          "switch+VTI": 2
+        },
+        "first_including_ties": {
+          "TQQQ": 9,
+          "switch": 2,
+          "VTI": 4
+        },
+        "fractional_win_count": {
+          "TQQQ": 9.0,
+          "switch": 1.0,
+          "VTI": 3.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2064.209317311089,
+          "switch": 1831.3279786364103,
+          "VTI": 1831.3279786364103
+        }
+      },
+      "previous_rebound_screen": {
+        "n": 8,
+        "winner_groups": {
+          "TQQQ": 4,
+          "VTI": 1,
+          "switch+VTI": 3
+        },
+        "first_including_ties": {
+          "TQQQ": 4,
+          "switch": 3,
+          "VTI": 4
+        },
+        "fractional_win_count": {
+          "TQQQ": 4.0,
+          "switch": 1.5,
+          "VTI": 2.5
+        },
+        "median_terminal_usd": {
+          "TQQQ": 1847.4315384178844,
+          "switch": 1740.0064410065283,
+          "VTI": 1790.5170054457521
+        }
+      }
+    },
+    "63": {
+      "base": {
+        "n": 14,
+        "winner_groups": {
+          "TQQQ": 11,
+          "VTI": 2,
+          "switch+VTI": 1
+        },
+        "first_including_ties": {
+          "TQQQ": 11,
+          "switch": 1,
+          "VTI": 3
+        },
+        "fractional_win_count": {
+          "TQQQ": 11.0,
+          "switch": 0.5,
+          "VTI": 2.5
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2149.6049545952615,
+          "switch": 1985.961269836428,
+          "VTI": 1899.4780834330463
+        }
+      },
+      "all_overlapping": {
+        "n": 54,
+        "winner_groups": {
+          "TQQQ": 39,
+          "VTI": 10,
+          "switch": 1,
+          "switch+VTI": 4
+        },
+        "first_including_ties": {
+          "TQQQ": 39,
+          "switch": 5,
+          "VTI": 14
+        },
+        "fractional_win_count": {
+          "TQQQ": 39.0,
+          "switch": 3.0,
+          "VTI": 12.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2043.5018210569172,
+          "switch": 1796.8077522395977,
+          "VTI": 1871.929848267288
+        }
+      },
+      "base_cost_5bp_per_side": {
+        "n": 14,
+        "winner_groups": {
+          "TQQQ": 11,
+          "VTI": 2,
+          "switch+VTI": 1
+        },
+        "first_including_ties": {
+          "TQQQ": 11,
+          "switch": 1,
+          "VTI": 3
+        },
+        "fractional_win_count": {
+          "TQQQ": 11.0,
+          "switch": 0.5,
+          "VTI": 2.5
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2147.4564239060105,
+          "switch": 1978.8652556009888,
+          "VTI": 1899.4780834330463
+        }
+      },
+      "base_plus_rebound": {
+        "n": 5,
+        "winner_groups": {
+          "TQQQ": 3,
+          "VTI": 2
+        },
+        "first_including_ties": {
+          "TQQQ": 3,
+          "switch": 0,
+          "VTI": 2
+        },
+        "fractional_win_count": {
+          "TQQQ": 3.0,
+          "switch": 0,
+          "VTI": 2.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2022.5089239960002,
+          "switch": 1978.0851586973242,
+          "VTI": 1831.4185741399604
+        }
+      },
+      "base_plus_ma50": {
+        "n": 11,
+        "winner_groups": {
+          "TQQQ": 9,
+          "VTI": 2
+        },
+        "first_including_ties": {
+          "TQQQ": 9,
+          "switch": 0,
+          "VTI": 2
+        },
+        "fractional_win_count": {
+          "TQQQ": 9.0,
+          "switch": 0,
+          "VTI": 2.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 2208.7835391765752,
+          "switch": 1993.837380975532,
+          "VTI": 1905.33086875499
+        }
+      },
+      "previous_rebound_screen": {
+        "n": 8,
+        "winner_groups": {
+          "TQQQ": 3,
+          "VTI": 2,
+          "switch": 1,
+          "switch+VTI": 2
+        },
+        "first_including_ties": {
+          "TQQQ": 3,
+          "switch": 3,
+          "VTI": 4
+        },
+        "fractional_win_count": {
+          "TQQQ": 3.0,
+          "switch": 2.0,
+          "VTI": 3.0
+        },
+        "median_terminal_usd": {
+          "TQQQ": 1752.0380682968748,
+          "switch": 1815.761188591611,
+          "VTI": 1810.6086191186312
+        }
+      }
+    }
+  }
+}

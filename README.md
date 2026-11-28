@@ -8,6 +8,7 @@
 
 - **当前方案**：长期理论比例为 Hybrid-核心（[分析](claude_analysis_20261114/README.md)），周一一次性买入比例见[买入时机分析](claude_analysis_20261115/README.md)；机器可读文件为 [`current_plan.json`](current_plan.json)。
 - [Codex 11/27 纳指 200 日线切换策略回测与点位判断](codex_analysis_20261127_b/README.md)
+- [Codex 11/27 类似位置入场后三种策略的期末金额排名](codex_analysis_20261127_c/README.md)
 - [GPT 对 PR #1 的独立复核](gpt_review_20261113/README_IMPORT.md)
 - [Claude 11/13 版](claude_analysis_20261113/README.md)及其[勘误](claude_analysis_20261113/ERRATA_20261114.md)
 
