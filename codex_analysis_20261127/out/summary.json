@@ -1,0 +1,256 @@
+{
+  "inputs_sha256": {
+    "current_plan.json": "b8f143c0a18917a861bb3db0f929071bcfafbce86cdf1d97162af9ffd9fd6738",
+    "codex_analysis_20261127/data/history.json": "823c099088626a7dbe92cfd0edc27ff7991325dc518b9db6599988d4a5aab5da",
+    "codex_analysis_20261127/data/sources_web_20261127.json": "1d90cc787285f31aaede1defec10b70443cd177c087434d040b3f97b22730e87",
+    "codex_analysis_20261127/data/technical.json": "b3625c02be966f12debfb133209f58d75e84bb4efd504c5c7d84284cb514f9a0"
+  },
+  "market": {
+    "VTI": {
+      "close": 359.4,
+      "previous_week_pct": -8.377569992724542,
+      "week_pct": 5.69966472560437,
+      "both_weeks_pct": -3.1553986688583002,
+      "from_october_high_pct": -6.049040623202817
+    },
+    "TQQQ": {
+      "close": 48.85,
+      "previous_week_pct": -28.57142857142857,
+      "week_pct": 18.56796116504853,
+      "both_weeks_pct": -15.308599167822468,
+      "from_october_high_pct": -42.017804154302674
+    },
+    "QQQ": {
+      "close": 650.99,
+      "previous_week_pct": -10.507582108870539,
+      "week_pct": 6.991535869833165,
+      "both_weeks_pct": -4.25068761123123,
+      "from_october_high_pct": -14.305083853302792
+    },
+    "GSPC": {
+      "close": 7297.49,
+      "previous_week_pct": -8.612912227060953,
+      "week_pct": 5.601709889022177,
+      "both_weeks_pct": -3.4936726939948537,
+      "from_october_high_pct": -6.668943192994448
+    },
+    "NDX": {
+      "close": 26726.39,
+      "previous_week_pct": -10.430815631694257,
+      "week_pct": 6.781778562290586,
+      "both_weeks_pct": -4.356431887785961,
+      "from_october_high_pct": -14.405624819252338
+    },
+    "RSP": {
+      "close": 218.38,
+      "previous_week_pct": -6.203653463555792,
+      "week_pct": 5.273814114924802,
+      "both_weeks_pct": -1.2570085006330278,
+      "from_october_high_pct": -0.75440828940192
+    },
+    "RUT": {
+      "close": 2750.3,
+      "previous_week_pct": -7.478973226924301,
+      "week_pct": 6.526867018618865,
+      "both_weeks_pct": -1.4402488451848772,
+      "from_october_high_pct": -3.8094305439945075
+    },
+    "NVDA": {
+      "close": 150.49,
+      "previous_week_pct": -22.91679459625422,
+      "week_pct": 19.883693141081828,
+      "both_weeks_pct": -7.589806570463608,
+      "from_october_high_pct": -37.0966393579669
+    }
+  },
+  "go_stock": {
+    "NDX": {
+      "2026-11-20": {
+        "close": 25028.98,
+        "sma20": 27893.461499999998,
+        "sma50": 29224.261400000003,
+        "sma200": 28073.300499999998,
+        "rsi14": 31.277238316137712
+      },
+      "2026-11-27": {
+        "close": 26726.39,
+        "sma20": 27273.114,
+        "sma50": 29009.791800000003,
+        "sma200": 28098.60425000001,
+        "rsi14": 48.428703931101396
+      }
+    },
+    "TQQQ": {
+      "2026-11-20": {
+        "close": 41.2,
+        "sma20": 58.385000000000005,
+        "sma50": 68.78219999999999,
+        "sma200": 65.64744999999998,
+        "rsi14": 30.59923501912452
+      },
+      "2026-11-27": {
+        "close": 48.85,
+        "sma20": 53.80150000000001,
+        "sma50": 67.041,
+        "sma200": 65.57079999999998,
+        "rsi14": 46.30595393307258
+      }
+    },
+    "VTI": {
+      "2026-11-20": {
+        "close": 340.02,
+        "sma20": 367.89500000000004,
+        "sma50": 373.64059999999995,
+        "sma200": 361.1983000000002,
+        "rsi14": 29.737766964044326
+      },
+      "2026-11-27": {
+        "close": 359.4,
+        "sma20": 363.43449999999996,
+        "sma50": 372.19239999999996,
+        "sma200": 361.47250000000014,
+        "rsi14": 48.26164628280883
+      }
+    }
+  },
+  "vix": {
+    "2026-11-13": 19.3,
+    "2026-11-20": 35.89,
+    "2026-11-23": 26.62,
+    "2026-11-24": 26.36,
+    "2026-11-25": 28.29,
+    "2026-11-27": 23.81
+  },
+  "credit_bp": {
+    "BAMLH0A0HYM2": {
+      "2026-11-20": 376,
+      "2026-11-23": 363,
+      "2026-11-24": 372,
+      "2026-11-25": 377,
+      "2026-11-26": 377
+    },
+    "BAMLC0A0CM": {
+      "2026-11-20": 98,
+      "2026-11-23": 97,
+      "2026-11-24": 98,
+      "2026-11-25": 99,
+      "2026-11-26": 99
+    }
+  },
+  "history": {
+    "events": [
+      {
+        "date": "2010-07-09",
+        "retained": true,
+        "VTI": 9.067225333636397,
+        "TQQQ": 34.08569159911987
+      },
+      {
+        "date": "2011-08-26",
+        "retained": true,
+        "VTI": -1.2587569062378123,
+        "TQQQ": -4.619734931082641
+      },
+      {
+        "date": "2018-11-30",
+        "retained": true,
+        "VTI": -0.6225776304537578,
+        "TQQQ": -7.11808053848797
+      },
+      {
+        "date": "2020-03-27",
+        "retained": true,
+        "VTI": 18.48308007172641,
+        "TQQQ": 88.44899559846596
+      },
+      {
+        "date": "2022-03-18",
+        "retained": true,
+        "VTI": -16.10135312580937,
+        "TQQQ": -53.817011269569484
+      },
+      {
+        "date": "2022-05-27",
+        "retained": false,
+        "VTI": -2.67997241450334,
+        "TQQQ": -14.281387912623277
+      },
+      {
+        "date": "2022-06-24",
+        "retained": true,
+        "VTI": -5.949058326694024,
+        "TQQQ": -23.060029218092314
+      },
+      {
+        "date": "2022-10-21",
+        "retained": true,
+        "VTI": 6.600870431370498,
+        "TQQQ": 1.322409455711293
+      },
+      {
+        "date": "2022-11-11",
+        "retained": false,
+        "VTI": 5.603743167749631,
+        "TQQQ": 18.69170122166306
+      },
+      {
+        "date": "2025-04-11",
+        "retained": true,
+        "VTI": 16.671465767679482,
+        "TQQQ": 71.99220286367354
+      },
+      {
+        "date": "2025-04-25",
+        "retained": false,
+        "VTI": 15.689707507889317,
+        "TQQQ": 66.53693123376962
+      }
+    ],
+    "all_count": 11,
+    "retained_count": 8,
+    "tqqq_outperformed": 3,
+    "tqqq_median_pct": -1.6486627376856742,
+    "long_term": {
+      "VTI": {
+        "cagr_pct": 13.808789943116363,
+        "max_drawdown_pct": -35.00030409050046,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovered": "2020-08-12"
+      },
+      "TQQQ": {
+        "cagr_pct": 38.52949665434302,
+        "max_drawdown_pct": -81.65984811049698,
+        "peak": "2021-11-19",
+        "trough": "2022-12-28",
+        "recovered": "2024-12-04"
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "保留 VTI",
+      "tqqq_usd": 0,
+      "ndx_target_usd_from_tqqq": 0,
+      "approx_total_equity_notional_pct": 89.0,
+      "tqqq_only_one_day_loss_usd_if_ndx_down_5pct": 0.0,
+      "tqqq_only_loss_usd_at_historical_max_drawdown": -0.0
+    },
+    {
+      "case": "更换整个 VTI",
+      "tqqq_usd": 1750.0,
+      "ndx_target_usd_from_tqqq": 5250.0,
+      "approx_total_equity_notional_pct": 139.0,
+      "tqqq_only_one_day_loss_usd_if_ndx_down_5pct": 262.5,
+      "tqqq_only_loss_usd_at_historical_max_drawdown": 1429.0473419336972
+    },
+    {
+      "case": "全组合持有 TQQQ",
+      "tqqq_usd": 7000,
+      "ndx_target_usd_from_tqqq": 21000,
+      "approx_total_equity_notional_pct": 300,
+      "tqqq_only_one_day_loss_usd_if_ndx_down_5pct": 1050.0,
+      "tqqq_only_loss_usd_at_historical_max_drawdown": 5716.189367734789
+    }
+  ]
+}
