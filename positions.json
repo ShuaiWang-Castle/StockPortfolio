@@ -1,1 +1,58 @@
-{"account":"Firstrade 67905074 (Individual-Margin)","as_of":"2026-11-30","cash_usd":0.04,"executed_plan":"entry_one_shot_20261116","execution_note":"Bought the full basket by dollar amount (fractional shares), market orders, day, on 2026-11-25 13:13-13:15 ET. Total filled $6,999.98; residual cash $0.02.","last_change":"2026-11-30 midday, per user instruction: sold all MSFT (1.00535 sh @ $490.5468 = $493.16) and META (0.58224 sh @ $631.045 = $367.41); proceeds $860.57 rebalanced by formula: AMZN +$87.40 to match GOOGL; MU +$144.42 and AVGO +$194.67 to match TSM; remaining $434.08 split equally (+$144.69 each) into MU/AVGO/TSM. Earlier 2026-11-30: VTI->TQQQ swap and BRK.B sale split into TSM/AVGO/MU. 2026-11-27 user self-directed rotation out of XLV/SGOV into NVDA/MU/TSM. One-off overrides of plan weights; current_plan.json unchanged.","positions":[{"amount_usd":1800.36,"avg_cost":50.1377,"shares":35.9083,"ticker":"TQQQ"},{"amount_usd":1645.18,"avg_cost":147.0064,"shares":11.19122,"ticker":"NVDA"},{"amount_usd":490,"avg_cost":269.7555,"shares":1.81645,"ticker":"GOOGL"},{"amount_usd":507.4,"avg_cost":246.034,"shares":2.06231,"ticker":"AMZN"},{"amount_usd":881.71,"avg_cost":352.99,"shares":2.49783,"ticker":"TSM"},{"amount_usd":876.38,"avg_cost":313.68,"shares":2.79399,"ticker":"AVGO"},{"amount_usd":870.41,"avg_cost":663.19,"shares":1.31246,"ticker":"MU"}]}
+{
+ "account": "Firstrade 67905074 (Individual-Margin)",
+ "as_of": "2026-12-03",
+ "cash_usd": 0.04,
+ "executed_plan": "entry_one_shot_20261116",
+ "execution_note": "Bought the full basket by dollar amount (fractional shares), market orders, day, on 2026-11-25 13:13-13:15 ET. Total filled $6,999.98; residual cash $0.02.",
+ "last_change": "2026-11-30 midday, per user instruction: sold all MSFT (1.00535 sh @ $490.5468 = $493.16) and META (0.58224 sh @ $631.045 = $367.41); proceeds $860.57 rebalanced by formula: AMZN +$87.40 to match GOOGL; MU +$144.42 and AVGO +$194.67 to match TSM; remaining $434.08 split equally (+$144.69 each) into MU/AVGO/TSM. Earlier 2026-11-30: VTI->TQQQ swap and BRK.B sale split into TSM/AVGO/MU. 2026-11-27 user self-directed rotation out of XLV/SGOV into NVDA/MU/TSM. One-off overrides of plan weights; current_plan.json unchanged. 2026-12-02 user self-directed: cancelled the resting SOXL limit order (73 sh @ $41.00 GT90, unfilled) and bought SOXL directly at ~$44 instead. Share count verified 69.06535 from the user's Firstrade positions screenshot on 2026-12-03 (other 7 positions matched the record exactly). Total cost ~$3,038.88 implied by 69.06535 x $44 (funded by the 2026-12-01 $3,000 ACH; exact fill price pending History check). One-off override; current_plan.json unchanged.",
+ "positions": [
+  {
+   "amount_usd": 1800.36,
+   "avg_cost": 50.1377,
+   "shares": 35.9083,
+   "ticker": "TQQQ"
+  },
+  {
+   "amount_usd": 1645.18,
+   "avg_cost": 147.0064,
+   "shares": 11.19122,
+   "ticker": "NVDA"
+  },
+  {
+   "amount_usd": 490,
+   "avg_cost": 269.7555,
+   "shares": 1.81645,
+   "ticker": "GOOGL"
+  },
+  {
+   "amount_usd": 507.4,
+   "avg_cost": 246.034,
+   "shares": 2.06231,
+   "ticker": "AMZN"
+  },
+  {
+   "amount_usd": 881.71,
+   "avg_cost": 352.99,
+   "shares": 2.49783,
+   "ticker": "TSM"
+  },
+  {
+   "amount_usd": 876.38,
+   "avg_cost": 313.68,
+   "shares": 2.79399,
+   "ticker": "AVGO"
+  },
+  {
+   "amount_usd": 870.41,
+   "avg_cost": 663.19,
+   "shares": 1.31246,
+   "ticker": "MU"
+  },
+  {
+   "amount_usd": 3038.88,
+   "avg_cost": 44.0,
+   "shares": 69.06535,
+   "ticker": "SOXL"
+  }
+ ]
+}
